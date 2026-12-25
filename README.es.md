@@ -100,7 +100,7 @@ Ingeniero Backend Python, Automatización con IA y Sistemas de Datos en Caracas 
 
 | Pull Request | Estado | Alcance |
 | :--- | :---: | :--- |
-| **[hanzoai/cloud#58](https://github.com/hanzoai/cloud/pull/58)** | ![Fusionado](https://img.shields.io/badge/FUSIONADO-8957E5?style=flat-square) | Benchmark en Go sin dependencias (`CGO_ENABLED=0`) para agentes empresariales con control dual, versionado CAS y 27 pruebas bajo `-race` |
+| **[hanzoai/cloud#58](https://github.com/hanzoai/cloud/pull/58)** · **[#59](https://github.com/hanzoai/cloud/pull/59)** | ![Fusionado](https://img.shields.io/badge/FUSIONADO-8957E5?style=flat-square) | Benchmark en Go (`CGO_ENABLED=0`) para agentes empresariales con control dual (27 pruebas `-race`) y ruteo de modelos Enso restringido por calidad (RouteLLM) |
 | **[Get-Concord-AI/concord-mcp#388](https://github.com/Get-Concord-AI/concord-mcp/pull/388)** · **[#389](https://github.com/Get-Concord-AI/concord-mcp/pull/389)** | ![Fusionado](https://img.shields.io/badge/FUSIONADO-8957E5?style=flat-square) | Correcciones en TypeScript/MCP para marcadores de cierre en Cursor y reasignación forzada de tareas huérfanas |
 | **[prooflinedev/sdk-python#73](https://github.com/prooflinedev/sdk-python/pull/73)** | ![Abierto](https://img.shields.io/badge/ABIERTO-238636?style=flat-square) | Paridad tipada en `ReviewFilters` (`audits`) contra la especificación OpenAPI en los clientes Python síncrono y asíncrono |
 

@@ -100,7 +100,7 @@ Python Backend, AI Automation &amp; Data Systems Engineer based in Caracas (`UTC
 
 | Pull Request | Status | Scope |
 | :--- | :---: | :--- |
-| **[hanzoai/cloud#58](https://github.com/hanzoai/cloud/pull/58)** | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | Dependency-free Go (`CGO_ENABLED=0`) dual-control business-agent benchmark with CAS versioning and 27 race-tested cases |
+| **[hanzoai/cloud#58](https://github.com/hanzoai/cloud/pull/58)** · **[#59](https://github.com/hanzoai/cloud/pull/59)** | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | Go (`CGO_ENABLED=0`) dual-control business-agent benchmark (27 race-tested cases) and quality-constrained Enso model routing / RouteLLM benchmark |
 | **[Get-Concord-AI/concord-mcp#388](https://github.com/Get-Concord-AI/concord-mcp/pull/388)** · **[#389](https://github.com/Get-Concord-AI/concord-mcp/pull/389)** | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | TypeScript/MCP fixes for Cursor stop-hook markers and forced reassignment of stale tasks without a human owner |
 | **[prooflinedev/sdk-python#73](https://github.com/prooflinedev/sdk-python/pull/73)** | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square) | Typed `ReviewFilters` OpenAPI parity (`audits` parameter) across sync and async Python SDK clients |
 
