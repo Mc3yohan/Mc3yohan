@@ -9,12 +9,13 @@
 </p>
 
 <p>
-  <a href="https://quanticosystems.com"><img src="https://img.shields.io/badge/Quantico%20Systems-quanticosystems.com-1D4ED8?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/victor-yohan-betancourt-marin-2a648021b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/victor-betancourt-marin/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:yohanvictorb@gmail.com"><img src="https://img.shields.io/badge/Email-yohanvictorb%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mc3yohan.github.io/quantico-censo/"><img src="https://img.shields.io/badge/Live%20GIS%20Demo-GitHub%20Pages-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Live GIS Demo" /></a>
+  <a href="https://quanticosystems.com"><img src="https://img.shields.io/badge/System%20Demos-quanticosystems.com-1D4ED8?style=flat-square&logo=googlechrome&logoColor=white" alt="System Demos" /></a>
 </p>
 
-I build multi-currency POS/ERP backends, WhatsApp Business Cloud API sales assistants, geospatial field platforms, and self-hosted Python data pipelines through **[Quantico Systems](https://quanticosystems.com)**.
+Python Backend, AI Automation &amp; Data Systems Engineer based in Caracas (`UTC-4`, US Eastern overlap). I build multi-currency POS/ERP backends, deterministic WhatsApp Business Cloud API assistants, geospatial field platforms, and self-hosted Python ETL pipelines.
 
 ---
 
@@ -69,7 +70,29 @@ I build multi-currency POS/ERP backends, WhatsApp Business Cloud API sales assis
   </tr>
 </table>
 
-<sub>Client commercial systems built under Quantico Systems are maintained in private repositories; interactive demos are live at <a href="https://quanticosystems.com">quanticosystems.com</a>.</sub>
+### Applied Finance, Guardrails & API Services
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <p><strong><a href="https://github.com/Mc3yohan/fintual-portfolio-optimizer">fintual-portfolio-optimizer</a></strong></p>
+      <p><a href="https://github.com/Mc3yohan/fintual-portfolio-optimizer/actions/workflows/ci.yml"><img src="https://github.com/Mc3yohan/fintual-portfolio-optimizer/actions/workflows/ci.yml/badge.svg" alt="CI" /></a></p>
+      <p>Constrained Markowitz Mean-Variance portfolio optimization REST API using FastAPI, SciPy SLSQP, and Ledoit-Wolf covariance shrinkage.</p>
+    </td>
+    <td width="33.3%" valign="top">
+      <p><strong><a href="https://github.com/Mc3yohan/solana-exit-guard">solana-exit-guard</a></strong></p>
+      <p><a href="https://github.com/Mc3yohan/solana-exit-guard/actions/workflows/ci.yml"><img src="https://github.com/Mc3yohan/solana-exit-guard/actions/workflows/ci.yml/badge.svg" alt="CI" /></a></p>
+      <p>Deterministic pre-trade exit-liquidity and Token-2022 guardrail service combining CoinGecko Onchain API and Solana Mainnet RPC checks.</p>
+    </td>
+    <td width="33.3%" valign="top">
+      <p><strong><a href="https://github.com/Mc3yohan/fotolista-fiber">fotolista-fiber</a></strong></p>
+      <p><a href="https://github.com/Mc3yohan/fotolista-fiber/actions/workflows/ci.yml"><img src="https://github.com/Mc3yohan/fotolista-fiber/actions/workflows/ci.yml/badge.svg" alt="CI" /></a></p>
+      <p>Pay-per-export ($0.05) WhatsApp catalog photo studio API built on FastAPI and HTTP 402 (L402) micropayment flows over Nervos Fiber Network.</p>
+    </td>
+  </tr>
+</table>
+
+<sub>Client commercial systems are maintained in private repositories; interactive demos are available at <a href="https://quanticosystems.com">quanticosystems.com</a>.</sub>
 
 ---
 
@@ -78,7 +101,7 @@ I build multi-currency POS/ERP backends, WhatsApp Business Cloud API sales assis
 | Pull Request | Status | Scope |
 | :--- | :---: | :--- |
 | **[hanzoai/cloud#58](https://github.com/hanzoai/cloud/pull/58)** | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | Dependency-free Go (`CGO_ENABLED=0`) dual-control business-agent benchmark with CAS versioning and 27 race-tested cases |
-| **[Get-Concord-AI/concord-mcp#388](https://github.com/Get-Concord-AI/concord-mcp/pull/388)** · **[#389](https://github.com/Get-Concord-AI/concord-mcp/pull/389)** | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square) | TypeScript/MCP fixes for Cursor stop-hook markers and forced recovery of stale tasks without a human owner |
+| **[Get-Concord-AI/concord-mcp#388](https://github.com/Get-Concord-AI/concord-mcp/pull/388)** · **[#389](https://github.com/Get-Concord-AI/concord-mcp/pull/389)** | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | TypeScript/MCP fixes for Cursor stop-hook markers and forced reassignment of stale tasks without a human owner |
 | **[prooflinedev/sdk-python#73](https://github.com/prooflinedev/sdk-python/pull/73)** | ![Open](https://img.shields.io/badge/OPEN-238636?style=flat-square) | Typed `ReviewFilters` OpenAPI parity (`audits` parameter) across sync and async Python SDK clients |
 
 ---
